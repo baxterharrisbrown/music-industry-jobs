@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T16:05:46.148Z",
-  "total": 290,
+  "generated_at": "2026-11-30T20:03:18.780Z",
+  "total": 289,
   "jobs": [
     {
       "id": "greenhouse_8782517002",
@@ -426,7 +426,7 @@
     },
     {
       "id": "greenhouse_8951972002",
-      "title": "Associate Director, Employment & Compliance   ",
+      "title": "Associate Director, Employment & Compliance - BLA",
       "company": "Sony Music Entertainment",
       "company_id": "sony_music",
       "category": "Major Label",
@@ -438,8 +438,8 @@
       "salary_text": null,
       "salary_currency": "USD",
       "department": "Business Affairs",
-      "posted_at": "2026-11-20T11:55:49-05:00",
-      "updated_at": "2026-11-20T11:55:49-05:00",
+      "posted_at": "2026-11-30T12:45:10-05:00",
+      "updated_at": "2026-11-30T12:45:10-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8951972002",
       "source": "greenhouse",
       "seniority": "Director",
@@ -513,30 +513,6 @@
       "seniority": "Manager/Senior",
       "functions": [
         "Marketing"
-      ],
-      "is_grad_relevant": true
-    },
-    {
-      "id": "greenhouse_8746819002",
-      "title": "Business Solutions Architect - PDEGO",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, New York, New York",
-      "location_normalized": "United States, New York, New York",
-      "is_remote": false,
-      "salary_min": 165000,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Product & Engineering",
-      "posted_at": "2026-10-07T10:58:20-04:00",
-      "updated_at": "2026-10-07T10:58:20-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8746819002",
-      "source": "greenhouse",
-      "seniority": null,
-      "functions": [
-        "Technology & Product"
       ],
       "is_grad_relevant": true
     },
@@ -1107,30 +1083,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8908517002",
-      "title": "Director, Digital Retail Partnership and Marketing- The Orchard",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Taiwan, Taipei",
-      "location_normalized": "Asia, Taiwan, Taipei",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "The Orchard",
-      "posted_at": "2026-10-22T07:02:44-04:00",
-      "updated_at": "2026-10-22T07:02:44-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8908517002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [
-        "Marketing"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8908507002",
       "title": "Director, Digital Retail Partnership and Marketing- The Orchard",
       "company": "Sony Music Entertainment",
@@ -1147,6 +1099,30 @@
       "posted_at": "2026-10-22T06:54:25-04:00",
       "updated_at": "2026-10-22T06:54:25-04:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8908507002",
+      "source": "greenhouse",
+      "seniority": "Director",
+      "functions": [
+        "Marketing"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "greenhouse_8908517002",
+      "title": "Director, Digital Retail Partnership and Marketing- The Orchard",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Asia, Taiwan, Taipei",
+      "location_normalized": "Asia, Taiwan, Taipei",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "The Orchard",
+      "posted_at": "2026-10-22T07:02:44-04:00",
+      "updated_at": "2026-10-22T07:02:44-04:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8908517002",
       "source": "greenhouse",
       "seniority": "Director",
       "functions": [
@@ -1272,6 +1248,30 @@
       "is_grad_relevant": true
     },
     {
+      "id": "greenhouse_8690596002",
+      "title": "Finance Director",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Asia, Vietnam, Ho Chi Minh City",
+      "location_normalized": "Asia, Vietnam, Ho Chi Minh City",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Finance (Corporate)",
+      "posted_at": "2026-10-07T10:58:20-04:00",
+      "updated_at": "2026-10-07T10:58:20-04:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690596002",
+      "source": "greenhouse",
+      "seniority": "Director",
+      "functions": [
+        "Finance & Accounting"
+      ],
+      "is_grad_relevant": true
+    },
+    {
       "id": "greenhouse_8690346002",
       "title": "Finance Director",
       "company": "Sony Music Entertainment",
@@ -1312,30 +1312,6 @@
       "posted_at": "2026-10-07T10:58:20-04:00",
       "updated_at": "2026-10-07T10:58:20-04:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690344002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [
-        "Finance & Accounting"
-      ],
-      "is_grad_relevant": true
-    },
-    {
-      "id": "greenhouse_8690596002",
-      "title": "Finance Director",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Vietnam, Ho Chi Minh City",
-      "location_normalized": "Asia, Vietnam, Ho Chi Minh City",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Finance (Corporate)",
-      "posted_at": "2026-10-07T10:58:20-04:00",
-      "updated_at": "2026-10-07T10:58:20-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690596002",
       "source": "greenhouse",
       "seniority": "Director",
       "functions": [
@@ -1439,30 +1415,6 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8705072002",
-      "title": "Lead Software Engineer",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
-      "location_normalized": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Product & Engineering",
-      "posted_at": "2026-10-07T10:58:20-04:00",
-      "updated_at": "2026-10-07T10:58:20-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8705072002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Technology & Product"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8643104002",
       "title": "Lead Software Engineer",
       "company": "Sony Music Entertainment",
@@ -1479,6 +1431,30 @@
       "posted_at": "2026-10-07T10:58:20-04:00",
       "updated_at": "2026-10-07T10:58:20-04:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8643104002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "greenhouse_8705072002",
+      "title": "Lead Software Engineer",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
+      "location_normalized": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Product & Engineering",
+      "posted_at": "2026-10-07T10:58:20-04:00",
+      "updated_at": "2026-10-07T10:58:20-04:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8705072002",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [
@@ -1535,30 +1511,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8456255002",
-      "title": "Manager, A&R - AWAL",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, New York, New York",
-      "location_normalized": "United States, New York, New York",
-      "is_remote": false,
-      "salary_min": 75000,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "AWAL",
-      "posted_at": "2026-10-07T10:58:20-04:00",
-      "updated_at": "2026-10-07T10:58:20-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8456255002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Artist & Label Services"
-      ],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8459852002",
       "title": "Manager, A&R - AWAL",
       "company": "Sony Music Entertainment",
@@ -1575,6 +1527,30 @@
       "posted_at": "2026-10-07T10:58:20-04:00",
       "updated_at": "2026-10-07T10:58:20-04:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8459852002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Artist & Label Services"
+      ],
+      "is_grad_relevant": false
+    },
+    {
+      "id": "greenhouse_8456255002",
+      "title": "Manager, A&R - AWAL",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "United States, New York, New York",
+      "location_normalized": "United States, New York, New York",
+      "is_remote": false,
+      "salary_min": 75000,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "AWAL",
+      "posted_at": "2026-10-07T10:58:20-04:00",
+      "updated_at": "2026-10-07T10:58:20-04:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8456255002",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [
@@ -2011,28 +1987,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8867523002",
-      "title": "Physical Sales & E-Commerce Executive, SEA",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Philippines, Manila",
-      "location_normalized": "Asia, Philippines, Manila",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME Singapore",
-      "posted_at": "2026-10-14T22:23:15-04:00",
-      "updated_at": "2026-10-14T22:23:15-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8867523002",
-      "source": "greenhouse",
-      "seniority": null,
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8781285002",
       "title": "Physical Sales & E-Commerce Executive, SEA",
       "company": "Sony Music Entertainment",
@@ -2049,6 +2003,28 @@
       "posted_at": "2026-10-23T01:21:18-04:00",
       "updated_at": "2026-10-23T01:21:18-04:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8781285002",
+      "source": "greenhouse",
+      "seniority": null,
+      "functions": [],
+      "is_grad_relevant": false
+    },
+    {
+      "id": "greenhouse_8867523002",
+      "title": "Physical Sales & E-Commerce Executive, SEA",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Asia, Philippines, Manila",
+      "location_normalized": "Asia, Philippines, Manila",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "SME Singapore",
+      "posted_at": "2026-10-14T22:23:15-04:00",
+      "updated_at": "2026-10-14T22:23:15-04:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8867523002",
       "source": "greenhouse",
       "seniority": null,
       "functions": [],
@@ -2248,28 +2224,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8346566002",
-      "title": "Senior Accountant",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Taiwan, Taipei",
-      "location_normalized": "Asia, Taiwan, Taipei",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME Taiwan",
-      "posted_at": "2026-10-07T10:58:20-04:00",
-      "updated_at": "2026-10-07T10:58:20-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8346566002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8894039002",
       "title": "Senior Accountant",
       "company": "Sony Music Entertainment",
@@ -2286,6 +2240,28 @@
       "posted_at": "2026-10-22T01:44:28-04:00",
       "updated_at": "2026-10-22T01:44:28-04:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8894039002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [],
+      "is_grad_relevant": false
+    },
+    {
+      "id": "greenhouse_8346566002",
+      "title": "Senior Accountant",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Asia, Taiwan, Taipei",
+      "location_normalized": "Asia, Taiwan, Taipei",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "SME Taiwan",
+      "posted_at": "2026-10-07T10:58:20-04:00",
+      "updated_at": "2026-10-07T10:58:20-04:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8346566002",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [],
@@ -2769,30 +2745,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8642082002",
-      "title": "VP, Commerce - Catalog - The Orchard",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, New York, New York",
-      "location_normalized": "United States, New York, New York",
-      "is_remote": false,
-      "salary_min": 150000,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "The Orchard",
-      "posted_at": "2026-10-07T10:58:20-04:00",
-      "updated_at": "2026-10-07T10:58:20-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8642082002",
-      "source": "greenhouse",
-      "seniority": "VP/Executive",
-      "functions": [
-        "Artist & Label Services"
-      ],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8789383002",
       "title": "VP, Commerce, Latin/Iberia - The Orchard",
       "company": "Sony Music Entertainment",
@@ -2837,30 +2789,6 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8891151002",
-      "title": "Werkstudent Recruiting & Early Careers (m/w/d)",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Europe, Germany, Berlin",
-      "location_normalized": "Europe, Germany, Berlin",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME Germany",
-      "posted_at": "2026-11-25T07:56:57-05:00",
-      "updated_at": "2026-11-25T07:56:57-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8891151002",
-      "source": "greenhouse",
-      "seniority": null,
-      "functions": [
-        "People & Talent"
-      ],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_5291716007",
       "title": "Lead Software Engineer (Portals)",
       "company": "SoundExchange",
@@ -2879,6 +2807,30 @@
       "apply_url": "https://job-boards.greenhouse.io/soundexchangeinc/jobs/5291716007",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
+      "functions": [
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "greenhouse_5289191007",
+      "title": "Software Engineer (New Business/New Tech)",
+      "company": "SoundExchange",
+      "company_id": "soundexchange",
+      "category": "Rights & Royalties",
+      "location": "United States",
+      "location_normalized": "United States",
+      "is_remote": false,
+      "salary_min": 120000,
+      "salary_max": 155000,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Engineering",
+      "posted_at": "2026-11-30T10:45:21-05:00",
+      "updated_at": "2026-11-30T10:45:21-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/soundexchangeinc/jobs/5289191007",
+      "source": "greenhouse",
+      "seniority": null,
       "functions": [
         "Technology & Product"
       ],
@@ -3138,30 +3090,6 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8821978002",
-      "title": "Commerce & Artist Marketing Coordinator",
-      "company": "UnitedMasters",
-      "company_id": "unitedmasters",
-      "category": "Music Tech",
-      "location": "Brooklyn, NY ",
-      "location_normalized": "Brooklyn, NY",
-      "is_remote": false,
-      "salary_min": 29,
-      "salary_max": 34,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Artist Marketing",
-      "posted_at": "2026-11-23T10:38:06-05:00",
-      "updated_at": "2026-11-23T10:38:06-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8821978002",
-      "source": "greenhouse",
-      "seniority": "Entry/Associate",
-      "functions": [
-        "Marketing"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8936947002",
       "title": "Context Director",
       "company": "UnitedMasters",
@@ -3178,28 +3106,6 @@
       "posted_at": "2026-11-23T10:38:37-05:00",
       "updated_at": "2026-11-23T10:38:37-05:00",
       "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8936947002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
-      "id": "greenhouse_8931199002",
-      "title": "Context Director",
-      "company": "UnitedMasters",
-      "company_id": "unitedmasters",
-      "category": "Music Tech",
-      "location": "Brooklyn, NY",
-      "location_normalized": "Brooklyn, NY",
-      "is_remote": false,
-      "salary_min": 120000,
-      "salary_max": 140000,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Context",
-      "posted_at": "2026-11-23T10:39:16-05:00",
-      "updated_at": "2026-11-23T10:39:16-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8931199002",
       "source": "greenhouse",
       "seniority": "Director",
       "functions": [],
@@ -3276,30 +3182,6 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8508525002",
-      "title": "Head of Legal",
-      "company": "UnitedMasters",
-      "company_id": "unitedmasters",
-      "category": "Music Tech",
-      "location": "Brooklyn, New York",
-      "location_normalized": "Brooklyn, New York",
-      "is_remote": false,
-      "salary_min": 220000,
-      "salary_max": 300000,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Legal",
-      "posted_at": "2026-09-15T11:30:43-04:00",
-      "updated_at": "2026-09-15T11:30:43-04:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8508525002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [
-        "Legal & Business Affairs"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8868929002",
       "title": "Jr. Producer ",
       "company": "UnitedMasters",
@@ -3371,6 +3253,30 @@
       "is_grad_relevant": true
     },
     {
+      "id": "greenhouse_8937093002",
+      "title": "Program Manager",
+      "company": "UnitedMasters",
+      "company_id": "unitedmasters",
+      "category": "Music Tech",
+      "location": "Brooklyn, NY",
+      "location_normalized": "Brooklyn, NY",
+      "is_remote": false,
+      "salary_min": 70000,
+      "salary_max": 90000,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Project Management",
+      "posted_at": "2026-11-23T10:50:45-05:00",
+      "updated_at": "2026-11-23T10:50:45-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8937093002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Operations"
+      ],
+      "is_grad_relevant": true
+    },
+    {
       "id": "greenhouse_8792062002",
       "title": "Program Manager",
       "company": "UnitedMasters",
@@ -3395,28 +3301,26 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8937093002",
-      "title": "Program Manager",
+      "id": "greenhouse_8965775002",
+      "title": "Social-First Creatives (Art Directors + Copywriters)",
       "company": "UnitedMasters",
       "company_id": "unitedmasters",
       "category": "Music Tech",
       "location": "Brooklyn, NY",
       "location_normalized": "Brooklyn, NY",
       "is_remote": false,
-      "salary_min": 70000,
-      "salary_max": 90000,
+      "salary_min": null,
+      "salary_max": null,
       "salary_text": null,
       "salary_currency": "USD",
-      "department": "Project Management",
-      "posted_at": "2026-11-23T10:50:45-05:00",
-      "updated_at": "2026-11-23T10:50:45-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8937093002",
+      "department": "Translation+",
+      "posted_at": "2026-11-30T13:46:55-05:00",
+      "updated_at": "2026-11-30T13:46:55-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8965775002",
       "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Operations"
-      ],
-      "is_grad_relevant": true
+      "seniority": null,
+      "functions": [],
+      "is_grad_relevant": false
     },
     {
       "id": "greenhouse_8922601002",
@@ -3465,7 +3369,7 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8936980002",
+      "id": "greenhouse_8868519002",
       "title": "Sr. Context Planner",
       "company": "UnitedMasters",
       "company_id": "unitedmasters",
@@ -3478,9 +3382,9 @@
       "salary_text": null,
       "salary_currency": "USD",
       "department": "Context",
-      "posted_at": "2026-11-23T10:53:36-05:00",
-      "updated_at": "2026-11-23T10:53:36-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8936980002",
+      "posted_at": "2026-11-30T15:03:04-05:00",
+      "updated_at": "2026-11-30T15:03:04-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8868519002",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [],
@@ -4876,6 +4780,30 @@
       "is_grad_relevant": true
     },
     {
+      "id": "lever_b86e68a0-cf4a-4ec9-8667-eb3a44e2ed06",
+      "title": "Music Marketing Manager - Korea",
+      "company": "Spotify",
+      "company_id": "spotify",
+      "category": "Streaming",
+      "location": "Seoul",
+      "location_normalized": "Seoul",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Music Marketing",
+      "posted_at": "2026-11-30T10:15:24.729Z",
+      "updated_at": "2026-11-30T10:15:24.729Z",
+      "apply_url": "https://jobs.lever.co/spotify/b86e68a0-cf4a-4ec9-8667-eb3a44e2ed06",
+      "source": "lever",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Marketing"
+      ],
+      "is_grad_relevant": true
+    },
+    {
       "id": "lever_080868dd-fc8c-4648-b6ab-6780d8ca3d63",
       "title": "Principal Product Manager - Audio and Media Playback",
       "company": "Spotify",
@@ -5088,6 +5016,30 @@
       "apply_url": "https://jobs.lever.co/spotify/80774cf2-a4f5-47b0-a585-2c122500cfd0",
       "source": "lever",
       "seniority": "Manager/Senior",
+      "functions": [
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "lever_58b9221c-f938-4c9c-b462-0c3bb5d0f1a4",
+      "title": "Security Engineer -  Enterprise Security",
+      "company": "Spotify",
+      "company_id": "spotify",
+      "category": "Streaming",
+      "location": "Toronto",
+      "location_normalized": "Toronto",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Platform",
+      "posted_at": "2026-10-13T13:23:15.030Z",
+      "updated_at": "2026-10-13T13:23:15.030Z",
+      "apply_url": "https://jobs.lever.co/spotify/58b9221c-f938-4c9c-b462-0c3bb5d0f1a4",
+      "source": "lever",
+      "seniority": null,
       "functions": [
         "Technology & Product"
       ],
@@ -5637,6 +5589,30 @@
       "posted_at": "2026-09-04T15:25:52.293Z",
       "updated_at": "2026-09-04T15:25:52.293Z",
       "apply_url": "https://jobs.lever.co/spotify/e7b01c1e-4246-4f31-83ea-9219c8b22c83",
+      "source": "lever",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "lever_2e14b737-4949-464f-85fe-424b15bc9b32",
+      "title": "Senior Product Manager - Core Experience, Playback",
+      "company": "Spotify",
+      "company_id": "spotify",
+      "category": "Streaming",
+      "location": "London",
+      "location_normalized": "London",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Experience",
+      "posted_at": "2026-11-30T13:56:15.753Z",
+      "updated_at": "2026-11-30T13:56:15.753Z",
+      "apply_url": "https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32",
       "source": "lever",
       "seniority": "Manager/Senior",
       "functions": [
