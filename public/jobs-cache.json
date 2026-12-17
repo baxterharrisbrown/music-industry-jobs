@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:50:48.252Z",
-  "total": 158,
+  "generated_at": "2026-12-17T14:03:20.349Z",
+  "total": 159,
   "jobs": [
     {
       "id": "greenhouse_8963899002",
@@ -68,31 +68,6 @@
       "functions": [
         "Finance & Accounting",
         "Analytics & Data"
-      ],
-      "is_grad_relevant": true
-    },
-    {
-      "id": "greenhouse_8871782002",
-      "title": "Analyst, Marketing Financial Planning",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, New York, New York",
-      "location_normalized": "United States, New York, New York",
-      "is_remote": false,
-      "salary_min": 61000,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Finance (Corporate)",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8871782002",
-      "source": "greenhouse",
-      "seniority": "Entry/Associate",
-      "functions": [
-        "Finance & Accounting",
-        "Marketing"
       ],
       "is_grad_relevant": true
     },
@@ -988,30 +963,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8690346002",
-      "title": "Finance Director",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Indonesia, Jakarta",
-      "location_normalized": "Asia, Indonesia, Jakarta",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Finance (Corporate)",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690346002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [
-        "Finance & Accounting"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8690596002",
       "title": "Finance Director",
       "company": "Sony Music Entertainment",
@@ -1028,6 +979,30 @@
       "posted_at": "2026-12-04T10:56:23-05:00",
       "updated_at": "2026-12-04T10:56:23-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690596002",
+      "source": "greenhouse",
+      "seniority": "Director",
+      "functions": [
+        "Finance & Accounting"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "greenhouse_8690346002",
+      "title": "Finance Director",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Asia, Indonesia, Jakarta",
+      "location_normalized": "Asia, Indonesia, Jakarta",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Finance (Corporate)",
+      "posted_at": "2026-12-04T10:56:23-05:00",
+      "updated_at": "2026-12-04T10:56:23-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690346002",
       "source": "greenhouse",
       "seniority": "Director",
       "functions": [
@@ -1060,28 +1035,6 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8969596002",
-      "title": "Graphic Designer - Southern Rose ",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, Tennessee, Nashville",
-      "location_normalized": "United States, Tennessee, Nashville",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Ceremony of Roses",
-      "posted_at": "2026-12-04T13:25:21-05:00",
-      "updated_at": "2026-12-04T13:25:21-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8969596002",
-      "source": "greenhouse",
-      "seniority": null,
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8972689002",
       "title": "Graphic Designer - Southern Rose ",
       "company": "Sony Music Entertainment",
@@ -1098,6 +1051,28 @@
       "posted_at": "2026-12-04T13:25:24-05:00",
       "updated_at": "2026-12-04T13:25:24-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972689002",
+      "source": "greenhouse",
+      "seniority": null,
+      "functions": [],
+      "is_grad_relevant": false
+    },
+    {
+      "id": "greenhouse_8969596002",
+      "title": "Graphic Designer - Southern Rose ",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "United States, Tennessee, Nashville",
+      "location_normalized": "United States, Tennessee, Nashville",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Ceremony of Roses",
+      "posted_at": "2026-12-04T13:25:21-05:00",
+      "updated_at": "2026-12-04T13:25:21-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8969596002",
       "source": "greenhouse",
       "seniority": null,
       "functions": [],
@@ -1128,30 +1103,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8705072002",
-      "title": "Lead Software Engineer",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
-      "location_normalized": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Product & Engineering",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8705072002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Technology & Product"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8643104002",
       "title": "Lead Software Engineer",
       "company": "Sony Music Entertainment",
@@ -1168,6 +1119,30 @@
       "posted_at": "2026-12-04T10:56:23-05:00",
       "updated_at": "2026-12-04T10:56:23-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8643104002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "greenhouse_8705072002",
+      "title": "Lead Software Engineer",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
+      "location_normalized": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Product & Engineering",
+      "posted_at": "2026-12-04T10:56:23-05:00",
+      "updated_at": "2026-12-04T10:56:23-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8705072002",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [
@@ -1237,8 +1212,8 @@
       "salary_text": null,
       "salary_currency": "USD",
       "department": "RG Live",
-      "posted_at": "2026-12-15T11:23:10-05:00",
-      "updated_at": "2026-12-15T11:23:10-05:00",
+      "posted_at": "2026-12-17T07:14:26-05:00",
+      "updated_at": "2026-12-17T07:14:26-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8985094002",
       "source": "greenhouse",
       "seniority": "Entry/Associate",
@@ -1607,6 +1582,30 @@
       "is_grad_relevant": true
     },
     {
+      "id": "greenhouse_8971345002",
+      "title": "Purchase-to-Pay Supervisor - Global Financial Shared Services Mexico",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Latin America, Mexico, Mexico City",
+      "location_normalized": "Latin America, Mexico, Mexico City",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Finance - Shared Services",
+      "posted_at": "2026-12-16T15:04:50-05:00",
+      "updated_at": "2026-12-16T15:04:50-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8971345002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Finance & Accounting"
+      ],
+      "is_grad_relevant": true
+    },
+    {
       "id": "greenhouse_8191188002",
       "title": "Rechtsreferendar (m/w/d) Legal & Business Affairs",
       "company": "Sony Music Entertainment",
@@ -1627,6 +1626,30 @@
       "seniority": null,
       "functions": [
         "Legal & Business Affairs"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "greenhouse_8974909002",
+      "title": "Record-to-Report Supervisor - Global Financial Shared Services Mexico",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Latin America, Mexico, Mexico City",
+      "location_normalized": "Latin America, Mexico, Mexico City",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Finance - Shared Services",
+      "posted_at": "2026-12-16T15:16:53-05:00",
+      "updated_at": "2026-12-16T15:16:53-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8974909002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Finance & Accounting"
       ],
       "is_grad_relevant": true
     },
