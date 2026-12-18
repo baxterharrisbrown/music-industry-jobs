@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:03:20.349Z",
-  "total": 159,
+  "generated_at": "2026-12-18T13:42:45.523Z",
+  "total": 157,
   "jobs": [
     {
       "id": "greenhouse_8963899002",
@@ -1035,28 +1035,6 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8972689002",
-      "title": "Graphic Designer - Southern Rose ",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, California, Los Angeles",
-      "location_normalized": "United States, California, Los Angeles",
-      "is_remote": false,
-      "salary_min": 70000,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Ceremony of Roses",
-      "posted_at": "2026-12-04T13:25:24-05:00",
-      "updated_at": "2026-12-04T13:25:24-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972689002",
-      "source": "greenhouse",
-      "seniority": null,
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8969596002",
       "title": "Graphic Designer - Southern Rose ",
       "company": "Sony Music Entertainment",
@@ -1073,6 +1051,28 @@
       "posted_at": "2026-12-04T13:25:21-05:00",
       "updated_at": "2026-12-04T13:25:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8969596002",
+      "source": "greenhouse",
+      "seniority": null,
+      "functions": [],
+      "is_grad_relevant": false
+    },
+    {
+      "id": "greenhouse_8972689002",
+      "title": "Graphic Designer - Southern Rose ",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "United States, California, Los Angeles",
+      "location_normalized": "United States, California, Los Angeles",
+      "is_remote": false,
+      "salary_min": 70000,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Ceremony of Roses",
+      "posted_at": "2026-12-04T13:25:24-05:00",
+      "updated_at": "2026-12-04T13:25:24-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972689002",
       "source": "greenhouse",
       "seniority": null,
       "functions": [],
@@ -1390,30 +1390,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8615200002",
-      "title": "Marketing Supervisor, Columbia ",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, China, Beijing",
-      "location_normalized": "Asia, China, Beijing",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME China",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8615200002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Marketing"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8579935002",
       "title": "Optimization Manager ",
       "company": "Sony Music Entertainment",
@@ -1504,6 +1480,31 @@
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "greenhouse_8989922002",
+      "title": "Principal Software Engineer, Accounting Products - PDEGO",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "United States, New York, New York",
+      "location_normalized": "United States, New York, New York",
+      "is_remote": false,
+      "salary_min": 220000,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Product & Engineering",
+      "posted_at": "2026-12-17T16:01:07-05:00",
+      "updated_at": "2026-12-17T16:01:07-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8989922002",
+      "source": "greenhouse",
+      "seniority": null,
+      "functions": [
+        "Finance & Accounting",
         "Technology & Product"
       ],
       "is_grad_relevant": true
@@ -1726,28 +1727,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8894039002",
-      "title": "Senior Accountant",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, India, Mumbai",
-      "location_normalized": "Asia, India, Mumbai",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME Middle East",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8894039002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8346566002",
       "title": "Senior Accountant",
       "company": "Sony Music Entertainment",
@@ -1764,6 +1743,28 @@
       "posted_at": "2026-12-04T10:56:23-05:00",
       "updated_at": "2026-12-04T10:56:23-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8346566002",
+      "source": "greenhouse",
+      "seniority": "Manager/Senior",
+      "functions": [],
+      "is_grad_relevant": false
+    },
+    {
+      "id": "greenhouse_8894039002",
+      "title": "Senior Accountant",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "Asia, India, Mumbai",
+      "location_normalized": "Asia, India, Mumbai",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "SME Middle East",
+      "posted_at": "2026-12-04T10:56:23-05:00",
+      "updated_at": "2026-12-04T10:56:23-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8894039002",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [],
@@ -1913,30 +1914,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8630624002",
-      "title": "Social Content & D2C Growth Supervisor",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, China, Beijing",
-      "location_normalized": "Asia, China, Beijing",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME China",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8630624002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Marketing"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8724290002",
       "title": "Solution Manager - The Orchard",
       "company": "Sony Music Entertainment",
@@ -1956,30 +1933,6 @@
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [],
-      "is_grad_relevant": false
-    },
-    {
-      "id": "greenhouse_8369985002",
-      "title": "Sr. Manager, Label Management - The Orchard",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Korea, Seoul",
-      "location_normalized": "Asia, Korea, Seoul",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "The Orchard",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8369985002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Artist & Label Services"
-      ],
       "is_grad_relevant": false
     },
     {
@@ -2845,30 +2798,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8936820002",
-      "title": "Strategy Director ",
-      "company": "UnitedMasters",
-      "company_id": "unitedmasters",
-      "category": "Music Tech",
-      "location": "Brooklyn, NY",
-      "location_normalized": "Brooklyn, NY",
-      "is_remote": false,
-      "salary_min": 140000,
-      "salary_max": 165000,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Translation Strategy",
-      "posted_at": "2026-12-01T12:51:11-05:00",
-      "updated_at": "2026-12-01T12:51:11-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8936820002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [
-        "Strategy & Biz Dev"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8919433002",
       "title": "Temporary People Business Partner",
       "company": "UnitedMasters",
@@ -3163,28 +3092,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "lever_cc5124f5-1380-474e-95a5-611dad0654fe",
-      "title": "Infrastructure Engineer - Oracle DBA",
-      "company": "Warner Music Group",
-      "company_id": "warner_music",
-      "category": "Major Label",
-      "location": "Bangalore",
-      "location_normalized": "Bangalore",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Infrastructure",
-      "posted_at": "2026-06-18T20:51:20.330Z",
-      "updated_at": "2026-06-18T20:51:20.330Z",
-      "apply_url": "https://jobs.lever.co/wmg/cc5124f5-1380-474e-95a5-611dad0654fe",
-      "source": "lever",
-      "seniority": null,
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
       "id": "lever_a15e6825-e3fa-456a-a56b-30edb2bda144",
       "title": "Operations Associate",
       "company": "Warner Music Group",
@@ -3326,6 +3233,30 @@
       "seniority": "Manager/Senior",
       "functions": [],
       "is_grad_relevant": false
+    },
+    {
+      "id": "lever_7212c1cf-204d-436a-b46c-b13b08140503",
+      "title": "Senior Backend Engineer, Tech Royalties",
+      "company": "Warner Music Group",
+      "company_id": "warner_music",
+      "category": "Major Label",
+      "location": "Bangalore",
+      "location_normalized": "Bangalore",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Software Engineering",
+      "posted_at": "2026-12-17T15:23:51.834Z",
+      "updated_at": "2026-12-17T15:23:51.834Z",
+      "apply_url": "https://jobs.lever.co/wmg/7212c1cf-204d-436a-b46c-b13b08140503",
+      "source": "lever",
+      "seniority": "Manager/Senior",
+      "functions": [
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
     },
     {
       "id": "lever_25c7da98-8257-43db-ad3c-046b57a20254",
@@ -3746,6 +3677,30 @@
       "seniority": null,
       "functions": [
         "Legal & Business Affairs",
+        "Technology & Product"
+      ],
+      "is_grad_relevant": true
+    },
+    {
+      "id": "lever_f819ea15-1718-45b4-9541-2ab686e874b8",
+      "title": "Staff Engineer, Tech Royalties",
+      "company": "Warner Music Group",
+      "company_id": "warner_music",
+      "category": "Major Label",
+      "location": "Bangalore",
+      "location_normalized": "Bangalore",
+      "is_remote": false,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Software Engineering",
+      "posted_at": "2026-12-17T15:58:34.193Z",
+      "updated_at": "2026-12-17T15:58:34.193Z",
+      "apply_url": "https://jobs.lever.co/wmg/f819ea15-1718-45b4-9541-2ab686e874b8",
+      "source": "lever",
+      "seniority": null,
+      "functions": [
         "Technology & Product"
       ],
       "is_grad_relevant": true
