@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:07:29.909Z",
-  "total": 159,
+  "generated_at": "2026-12-21T16:44:06.981Z",
+  "total": 158,
   "jobs": [
     {
       "id": "greenhouse_8982403002",
@@ -935,30 +935,6 @@
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690605002",
       "source": "greenhouse",
       "seniority": null,
-      "functions": [
-        "Finance & Accounting"
-      ],
-      "is_grad_relevant": true
-    },
-    {
-      "id": "greenhouse_8690596002",
-      "title": "Finance Director",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Vietnam, Ho Chi Minh City",
-      "location_normalized": "Asia, Vietnam, Ho Chi Minh City",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Finance (Corporate)",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8690596002",
-      "source": "greenhouse",
-      "seniority": "Director",
       "functions": [
         "Finance & Accounting"
       ],
