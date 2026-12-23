@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T14:51:43.243Z",
-  "total": 157,
+  "generated_at": "2026-12-23T14:43:18.831Z",
+  "total": 156,
   "jobs": [
     {
       "id": "greenhouse_8982403002",
@@ -2722,30 +2722,6 @@
       "posted_at": "2026-12-22T00:01:36-05:00",
       "updated_at": "2026-12-22T00:01:36-05:00",
       "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8937080002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Operations"
-      ],
-      "is_grad_relevant": true
-    },
-    {
-      "id": "greenhouse_8924672002",
-      "title": "Sr. Program Manager ",
-      "company": "UnitedMasters",
-      "company_id": "unitedmasters",
-      "category": "Music Tech",
-      "location": "Brooklyn, NY",
-      "location_normalized": "Brooklyn, NY",
-      "is_remote": false,
-      "salary_min": 95000,
-      "salary_max": 115000,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Project Management",
-      "posted_at": "2026-12-22T00:01:35-05:00",
-      "updated_at": "2026-12-22T00:01:35-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8924672002",
       "source": "greenhouse",
       "seniority": "Manager/Senior",
       "functions": [
