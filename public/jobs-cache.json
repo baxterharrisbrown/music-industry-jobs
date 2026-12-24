@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T14:43:18.831Z",
-  "total": 156,
+  "generated_at": "2026-12-24T14:43:37.226Z",
+  "total": 152,
   "jobs": [
     {
       "id": "greenhouse_8982403002",
@@ -51,7 +51,7 @@
     },
     {
       "id": "greenhouse_8816151002",
-      "title": "A&R, Tamil",
+      "title": "A&R, South",
       "company": "Sony Music Entertainment",
       "company_id": "sony_music",
       "category": "Major Label",
@@ -63,8 +63,8 @@
       "salary_text": null,
       "salary_currency": "USD",
       "department": "SME India",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
+      "posted_at": "2026-12-24T06:27:38-05:00",
+      "updated_at": "2026-12-24T06:27:38-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8816151002",
       "source": "greenhouse",
       "seniority": null,
@@ -586,31 +586,6 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8713070002",
-      "title": "Coordinator, Marketing Operations",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Philippines, Manila",
-      "location_normalized": "Asia, Philippines, Manila",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME Philippines",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8713070002",
-      "source": "greenhouse",
-      "seniority": "Entry/Associate",
-      "functions": [
-        "Marketing",
-        "Operations"
-      ],
-      "is_grad_relevant": true
-    },
-    {
       "id": "greenhouse_8617129002",
       "title": "Creator Strategy & Viral Marketing Lead - AWAL",
       "company": "Sony Music Entertainment",
@@ -636,52 +611,28 @@
       "is_grad_relevant": true
     },
     {
-      "id": "greenhouse_8626284002",
-      "title": "Digital Marketing Creative Manager – Domestic",
+      "id": "greenhouse_8459858002",
+      "title": "Director A&R - AWAL",
       "company": "Sony Music Entertainment",
       "company_id": "sony_music",
       "category": "Major Label",
-      "location": "Asia, Indonesia, Jakarta",
-      "location_normalized": "Asia, Indonesia, Jakarta",
+      "location": "United States, California, Los Angeles",
+      "location_normalized": "United States, California, Los Angeles",
       "is_remote": false,
-      "salary_min": null,
+      "salary_min": 90000,
       "salary_max": null,
       "salary_text": null,
       "salary_currency": "USD",
-      "department": "SME Indonesia",
+      "department": "AWAL",
       "posted_at": "2026-12-04T10:56:23-05:00",
       "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8626284002",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8459858002",
       "source": "greenhouse",
-      "seniority": "Manager/Senior",
+      "seniority": "Director",
       "functions": [
-        "Marketing"
+        "Artist & Label Services"
       ],
-      "is_grad_relevant": true
-    },
-    {
-      "id": "greenhouse_8503286002",
-      "title": "Digital Marketing Manager, Catalogue",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "Asia, Malaysia, Kuala Lumpur",
-      "location_normalized": "Asia, Malaysia, Kuala Lumpur",
-      "is_remote": false,
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "SME Malaysia",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8503286002",
-      "source": "greenhouse",
-      "seniority": "Manager/Senior",
-      "functions": [
-        "Marketing"
-      ],
-      "is_grad_relevant": true
+      "is_grad_relevant": false
     },
     {
       "id": "greenhouse_8456238002",
@@ -700,30 +651,6 @@
       "posted_at": "2026-12-04T10:56:23-05:00",
       "updated_at": "2026-12-04T10:56:23-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8456238002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [
-        "Artist & Label Services"
-      ],
-      "is_grad_relevant": false
-    },
-    {
-      "id": "greenhouse_8459858002",
-      "title": "Director A&R - AWAL",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, California, Los Angeles",
-      "location_normalized": "United States, California, Los Angeles",
-      "is_remote": false,
-      "salary_min": 90000,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "AWAL",
-      "posted_at": "2026-12-04T10:56:23-05:00",
-      "updated_at": "2026-12-04T10:56:23-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8459858002",
       "source": "greenhouse",
       "seniority": "Director",
       "functions": [
@@ -989,28 +916,6 @@
       "is_grad_relevant": false
     },
     {
-      "id": "greenhouse_8972689002",
-      "title": "Graphic Designer - Southern Rose ",
-      "company": "Sony Music Entertainment",
-      "company_id": "sony_music",
-      "category": "Major Label",
-      "location": "United States, California, Los Angeles",
-      "location_normalized": "United States, California, Los Angeles",
-      "is_remote": false,
-      "salary_min": 70000,
-      "salary_max": null,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Ceremony of Roses",
-      "posted_at": "2026-12-04T13:25:24-05:00",
-      "updated_at": "2026-12-04T13:25:24-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972689002",
-      "source": "greenhouse",
-      "seniority": null,
-      "functions": [],
-      "is_grad_relevant": false
-    },
-    {
       "id": "greenhouse_8969596002",
       "title": "Graphic Designer - Southern Rose ",
       "company": "Sony Music Entertainment",
@@ -1027,6 +932,28 @@
       "posted_at": "2026-12-04T13:25:21-05:00",
       "updated_at": "2026-12-04T13:25:21-05:00",
       "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8969596002",
+      "source": "greenhouse",
+      "seniority": null,
+      "functions": [],
+      "is_grad_relevant": false
+    },
+    {
+      "id": "greenhouse_8972689002",
+      "title": "Graphic Designer - Southern Rose ",
+      "company": "Sony Music Entertainment",
+      "company_id": "sony_music",
+      "category": "Major Label",
+      "location": "United States, California, Los Angeles",
+      "location_normalized": "United States, California, Los Angeles",
+      "is_remote": false,
+      "salary_min": 70000,
+      "salary_max": null,
+      "salary_text": null,
+      "salary_currency": "USD",
+      "department": "Ceremony of Roses",
+      "posted_at": "2026-12-04T13:25:24-05:00",
+      "updated_at": "2026-12-04T13:25:24-05:00",
+      "apply_url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972689002",
       "source": "greenhouse",
       "seniority": null,
       "functions": [],
@@ -2726,30 +2653,6 @@
       "seniority": "Manager/Senior",
       "functions": [
         "Operations"
-      ],
-      "is_grad_relevant": true
-    },
-    {
-      "id": "greenhouse_8707583002",
-      "title": "Sr. Strategy Director",
-      "company": "UnitedMasters",
-      "company_id": "unitedmasters",
-      "category": "Music Tech",
-      "location": "New York",
-      "location_normalized": "New York",
-      "is_remote": false,
-      "salary_min": 140000,
-      "salary_max": 165000,
-      "salary_text": null,
-      "salary_currency": "USD",
-      "department": "Translation Strategy",
-      "posted_at": "2026-12-22T00:01:33-05:00",
-      "updated_at": "2026-12-22T00:01:33-05:00",
-      "apply_url": "https://job-boards.greenhouse.io/unitedmasterstranslation/jobs/8707583002",
-      "source": "greenhouse",
-      "seniority": "Director",
-      "functions": [
-        "Strategy & Biz Dev"
       ],
       "is_grad_relevant": true
     },
